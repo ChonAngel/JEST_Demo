@@ -1,0 +1,143 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Array and Object Snapshots should snapshot array of numbers 1`] = `
+[
+  1,
+  2,
+  3,
+  4,
+  5,
+]
+`;
+
+exports[`Array and Object Snapshots should snapshot mixed data types 1`] = `
+{
+  "array": [
+    1,
+    2,
+    3,
+  ],
+  "boolean": true,
+  "null": null,
+  "number": 42,
+  "object": {
+    "key": "value",
+  },
+  "string": "hello",
+}
+`;
+
+exports[`Array and Object Snapshots should snapshot nested object 1`] = `
+{
+  "app": {
+    "name": "My App",
+    "settings": {
+      "language": "en",
+      "notifications": {
+        "email": true,
+        "push": false,
+      },
+      "theme": "dark",
+    },
+    "version": "1.0.0",
+  },
+}
+`;
+
+exports[`Property Matchers Examples should handle dynamic ID with property matcher 1`] = `
+{
+  "age": 30,
+  "email": "dynamic@example.com",
+  "fullName": "Dynamic User",
+  "id": Any<Number>,
+  "memberSince": 2020,
+}
+`;
+
+exports[`Property Matchers Examples should handle dynamic timestamp 1`] = `
+{
+  "createdAt": Any<Date>,
+  "id": 1,
+  "metadata": {
+    "timestamp": Any<Number>,
+    "version": "1.0.0",
+  },
+  "name": "Test User",
+}
+`;
+
+exports[`User Formatter Snapshots formatAddress() should format US address 1`] = `"123 Main St, Springfield, IL 62701"`;
+
+exports[`User Formatter Snapshots formatAddress() should format address with apartment number 1`] = `"456 Oak Ave Apt 2B, Portland, OR 97201"`;
+
+exports[`User Formatter Snapshots formatUser() should format single user correctly 1`] = `
+{
+  "age": 30,
+  "email": "john.doe@example.com",
+  "fullName": "John Doe",
+  "id": 1,
+  "memberSince": 2022,
+}
+`;
+
+exports[`User Formatter Snapshots formatUser() should format user with different data 1`] = `
+{
+  "age": 25,
+  "email": "jane.smith@example.com",
+  "fullName": "Jane Smith",
+  "id": 2,
+  "memberSince": 2021,
+}
+`;
+
+exports[`User Formatter Snapshots formatUserList() should format empty user list 1`] = `[]`;
+
+exports[`User Formatter Snapshots formatUserList() should format multiple users 1`] = `
+[
+  {
+    "contact": "alice@example.com",
+    "name": "Alice Johnson",
+  },
+  {
+    "contact": "bob@example.com",
+    "name": "Bob Williams",
+  },
+  {
+    "contact": "charlie@example.com",
+    "name": "Charlie Brown",
+  },
+]
+`;
+
+exports[`User Formatter Snapshots formatUserList() should format single user in list 1`] = `
+[
+  {
+    "contact": "solo@example.com",
+    "name": "Solo User",
+  },
+]
+`;
+
+exports[`User Formatter Snapshots generateUserCard() should generate HTML for admin user 1`] = `
+"<div class="user-card">
+  <h2>Alice Admin</h2>
+  <p class="email">alice@example.com</p>
+  <span class="badge badge-admin">Admin</span>
+</div>"
+`;
+
+exports[`User Formatter Snapshots generateUserCard() should generate HTML for moderator 1`] = `
+"<div class="user-card">
+  <h2>Charlie Moderator</h2>
+  <p class="email">charlie@example.com</p>
+  <span class="badge badge-moderator">Moderator</span>
+</div>"
+`;
+
+exports[`User Formatter Snapshots generateUserCard() should generate HTML for regular user 1`] = `
+"<div class="user-card">
+  <h2>Bob User</h2>
+  <p class="email">bob@example.com</p>
+  <span class="badge badge-user">User</span>
+</div>"
+`;
